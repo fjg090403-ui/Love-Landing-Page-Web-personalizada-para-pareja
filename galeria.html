@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Redirección de Seguridad -->
+    <script>
+        if (localStorage.getItem('site_unlocked') !== 'true') {
+            window.location.href = 'index.html';
+        }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuerdos con Marina 📸</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Serif+JP:wght@300;400;700&family=Outfit:wght@300;500;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="gallery-body">
+    <!-- Fondo estrellado común -->
+    <div class="moon"></div>
+    <div class="stars"></div>
+
+    <!-- Botón de retorno -->
+    <a href="index.html" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Volver a inicio
+    </a>
+
+    <main class="gallery-page-container">
+        <h1 class="title" style="font-size: 3.5rem; margin-bottom: 8rem; z-index: 10; padding-top: 2rem;">Nuestros
+            Recuerdos</h1>
+        </br>
+        </br>
+        </br> </br>
+        </br>
+
+        <!-- Carrusel 3D Moderno -->
+        <div class="carousel-container" style="margin-top: 4rem;">
+            <div class="carousel" id="carousel">
+                <!-- Se inyectarán imágenes por JS -->
+            </div>
+
+            <div class="carousel-controls">
+                <button id="prevBtn" class="nav-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="carousel-caption" id="carouselCaption">Nuestro primer viaje</div>
+                <button id="nextBtn" class="nav-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        </br>
+        <!-- SECCIÓN 1: Cuadrícula Moderna Asimétrica  -->
+        <section class="gallery-section">
+            <h2 class="section-subtitle">Comiditaaaa</h2>
+            <div class="modern-grid trips-grid">
+                <div class="grid-item item-tall">
+                    <img src="images/comida1.jpg" alt="Viaje 1">
+                    <div class="item-overlay"><span>Foster Hollywood</span></div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/comida0.jpg" alt="Viaje 2">
+                    <div class="item-overlay"><span>xPecado</span></div>
+                </div>
+                <div class="grid-item item-wide">
+                    <img src="images/comida2.jpg" alt="Viaje 3">
+                    <div class="item-overlay"><span>Foster Hollywood</span></div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/comida3.jpg" alt="Viaje 4">
+                    <div class="item-overlay"><span>Tarta de queso con pistacho</span></div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: Citas y Momentos Especiales (Estilo Dark Gradient) -->
+        <section class="gallery-section dark-section">
+            <h2 class="section-subtitle">Nuestras Citas</h2>
+            <div class="modern-grid dates-grid">
+                <div class="grid-item item-wide">
+                    <img src="images/cita2.jpg" alt="Cita 1">
+                    <div class="item-overlay"><span>Cita Navideña</span></div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/cita1.jpg" alt="Cita 2">
+                    <div class="item-overlay"><span>Buffet Shusi</span></div>
+                </div>
+                <div class="grid-item item-tall">
+                    <img src="images/cita0.jpg" alt="Cita 3">
+                    <div class="item-overlay"><span>Ramen</span></div>
+                </div>
+                <div class="grid-item item-tall">
+                    <img src="images/cita3.jpg" alt="Cita 3">
+                    <div class="item-overlay"><span>Lego Date</span></div>
+                </div>
+                <div class="grid-item item-tall">
+                    <img src="images/cita4.jpg" alt="Cita 3">
+                    <div class="item-overlay"><span>Noche navideña</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="section-subtitle">Dúo Inmortal</h2>
+            <div class="modern-grid gaming-grid">
+                <div class="grid-item item-wide">
+                    <img src="images/duo0.jpg" alt="Gaming 1">
+                    <div class="item-overlay"><span>The last of us</span></div>
+                </div>
+                <div class="grid-item item-tall">
+                    <img src="images/duo1.jpg" alt="Gaming 2">
+                    <div class="item-overlay"><span>Chepa máxima</span></div>
+                </div>
+                <div class="grid-item item-big">
+                    <img src="images/duo2.jpg" alt="Gaming 2">
+                    <div class="item-overlay"><span>La mejor</span></div>
+                </div>
+                <div class="grid-item">
+                    <img src="images/duo3.jpg" alt="Gaming 2">
+                    <div class="item-overlay"><span>DuoQ a radiant</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const carousel = document.getElementById('carousel');
+        const carouselCaption = document.getElementById('carouselCaption');
+        const images = [
+            { src: 'images/img0.jpg', caption: 'Mis fotos favoritas de ti' },
+            { src: 'images/img1.jpg', caption: 'Mis fotos favoritas de ti' },
+            { src: 'images/img2.jpg', caption: 'Mis fotos favoritas de ti' },
+            { src: 'images/img3.jpg', caption: 'Nosotros' },
+            { src: 'images/img4.jpg', caption: 'Nosotros' },
+            { src: 'images/img5.jpg', caption: 'Nosotros' },
+            { src: 'images/img6.jpg', caption: 'Nosotros' },
+            { src: 'images/img7.jpg', caption: 'Nosotros' },
+            { src: 'images/img8.jpg', caption: 'Momentos Pokémon' },
+            { src: 'images/img9.jpg', caption: 'Momentos Pokémon' },
+            { src: 'images/img11.jpg', caption: 'Momentos Pokémon' },
+            { src: 'images/img12.jpg', caption: 'Momentos Pokémon' },
+            { src: 'images/img10.jpg', caption: 'Momentos Pokémon' }
+
+        ];
+
+        let currentIndex = 0;
+        let autoRotateTimer;
+
+        function renderCarousel() {
+            const angleStep = 360 / images.length;
+            carousel.innerHTML = images.map((img, i) => {
+                const angle = angleStep * i;
+                return `
+                    <div class="carousel-item" style="transform: rotateY(${angle}deg) translateZ(450px);" onclick="setFocus(${i})">
+                        <img src="${img.src}" alt="${img.caption}">
+                    </div>
+                `;
+            }).join('');
+
+            updateCarousel();
+            startAutoRotate();
+        }
+
+        function setFocus(index) {
+            currentIndex = index;
+            updateCarousel();
+            resetAutoRotate();
+        }
+
+        function updateCarousel() {
+            const angleStep = 360 / images.length;
+            const currentAngle = -angleStep * currentIndex;
+            carousel.style.transform = `rotateY(${currentAngle}deg)`;
+
+            carouselCaption.classList.remove('fade-in');
+            void carouselCaption.offsetWidth; // Trigger reflow
+            carouselCaption.innerText = images[currentIndex].caption;
+            carouselCaption.classList.add('fade-in');
+
+            const items = document.querySelectorAll('.carousel-item');
+            items.forEach((item, i) => {
+                const angle = angleStep * i;
+                if (i === currentIndex) {
+                    item.classList.add('active');
+                    // Empujar la activa un poco más hacia adelante (translateZ extra)
+                    item.style.transform = `rotateY(${angle}deg) translateZ(500px) scale(1.1)`;
+                } else {
+                    item.classList.remove('active');
+                    item.style.transform = `rotateY(${angle}deg) translateZ(450px) scale(1)`;
+                }
+            });
+        }
+
+        function next() {
+            currentIndex = (currentIndex + 1) % images.length;
+            updateCarousel();
+        }
+
+        function prev() {
+            currentIndex = (currentIndex - 1 + images.length) % images.length;
+            updateCarousel();
+        }
+
+        function startAutoRotate() {
+            autoRotateTimer = setInterval(next, 5000);
+        }
+
+        function resetAutoRotate() {
+            clearInterval(autoRotateTimer);
+            startAutoRotate();
+        }
+
+        document.getElementById('nextBtn').onclick = () => { next(); resetAutoRotate(); };
+        document.getElementById('prevBtn').onclick = () => { prev(); resetAutoRotate(); };
+
+        renderCarousel();
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

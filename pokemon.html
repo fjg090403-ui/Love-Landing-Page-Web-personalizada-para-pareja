@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventuras Pokémon ⚡</title>
+
+    <!-- Redirección de Seguridad -->
+    <script>
+        if (localStorage.getItem('site_unlocked') !== 'true') {
+            window.location.href = 'index.html';
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Serif+JP:wght@300;400;700&family=Outfit:wght@300;500;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="pokemon-body">
+
+    <!-- Animación de Fondo Sutil (Bolas de energía, estrellas) -->
+    <div class="poke-particles"></div>
+
+    <!-- Botón de retorno -->
+    <a href="index.html" class="back-btn val-back-btn" style="border-color: #ffcb05; color: #ffcb05; z-index: 100;">
+        <i class="fas fa-arrow-left"></i> Volver a Pantalla Principal
+    </a>
+
+    <main class="pokemon-container">
+        <!-- HEADER POKEMON -->
+        <header class="poke-header">
+            <h1 class="poke-title">NUESTRA AVENTURA POKÉMON</h1>
+            <p class="poke-subtitle">"Coleccionando momentos (y cartones brillantes) juntos."</p>
+        </header>
+
+        <!-- SECCIÓN 1: NUESTROS FAVORITOS (Cartas Holográficas) -->
+        <section class="poke-section">
+            <div class="poke-section-header">
+                <h2><i class="fas fa-star" style="color: #ffcb05;"></i> Nuestros Pokémon Favoritos <i
+                        class="fas fa-star" style="color: #ffcb05;"></i></h2>
+            </div>
+            <!-- EQUIPO MARINA -->
+            <div class="trainer-team">
+                <h3 class="trainer-name">Equipo de Marina (IIkristy)</h3>
+                <div class="cards-wrapper">
+                    <!-- Carta Sprigatito Line (Meowscarada/Sprigatito) -->
+                    <div class="tcg-card sprigatito-card">
+                        <div class="tcg-holo"></div>
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png"
+                            alt="Sprigatito" class="poke-art">
+                        <div class="tcg-info">
+                            <h4 class="poke-name">Sprigatito</h4>
+                            <span class="poke-type grass"><i class="fas fa-leaf"></i> Planta</span>
+                            <p class="poke-quote">"El gatito verde que nos robó el corazón desde Paldea."</p>
+                        </div>
+                    </div>
+
+                    <!-- Carta Sylveon -->
+                    <div class="tcg-card sylveon-card">
+                        <div class="tcg-holo"></div>
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png"
+                            alt="Sylveon" class="poke-art">
+                        <div class="tcg-info">
+                            <h4 class="poke-name">Sylveon</h4>
+                            <span class="poke-type fairy" style="background: #ffb6c1; color: #212121;"><i
+                                    class="fas fa-magic"></i> Hada</span>
+                            <p class="poke-quote">"Envuelve a su ser querido con sus lazos de amor eterno."</p>
+                        </div>
+                    </div>
+
+                    <!-- Carta Leafeon -->
+                    <div class="tcg-card leafeon-card">
+                        <div class="tcg-holo"></div>
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/470.png"
+                            alt="Leafeon" class="poke-art">
+                        <div class="tcg-info">
+                            <h4 class="poke-name">Leafeon</h4>
+                            <span class="poke-type grass"><i class="fas fa-leaf"></i> Planta</span>
+                            <p class="poke-quote">"Su frescura es como la paz que siento cuando estoy contigo."</p>
+                        </div>
+                    </div>
+
+                    <!-- Carta Espeon -->
+                    <div class="tcg-card espeon-card">
+                        <div class="tcg-holo"></div>
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/196.png"
+                            alt="Espeon" class="poke-art">
+                        <div class="tcg-info">
+                            <h4 class="poke-name">Espeon</h4>
+                            <span class="poke-type psychic"><i class="fas fa-eye"></i> Psíquico</span>
+                            <p class="poke-quote">"Adivina mis pensamientos incluso antes de que te los diga."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <div class="poke-favorites-grid">
+            <!-- EQUIPO ERFRAN -->
+            <div class="trainer-team">
+                <h3 class="trainer-name">Equipo del User (Erfran)</h3>
+                <div class="cards-wrapper">
+                    <!-- Carta Cinderace -->
+                    <div class="tcg-card cinderace-card">
+                        <div class="tcg-holo"></div>
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/815.png"
+                            alt="Cinderace" class="poke-art">
+                        <div class="tcg-info">
+                            <h4 class="poke-name">Cinderace</h4>
+                            <span class="poke-type fire"><i class="fas fa-fire"></i> Fuego</span>
+                            <p class="poke-quote">"Su poder de ataque es imparable, igual que mi pasión por ti."</p>
+                        </div>
+                    </div>
+
+                    <!-- Carta Gardevoir -->
+                    <div class="tcg-card gardevoir-card">
+                        <div class="tcg-holo"></div>
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/282.png"
+                            alt="Gardevoir" class="poke-art">
+                        <div class="tcg-info">
+                            <h4 class="poke-name">Gardevoir</h4>
+                            <span class="poke-type psychic"><i class="fas fa-eye"></i> Psíquico / Hada</span>
+                            <p class="poke-quote">"Protegerá a su entrenador con su vida, así como yo te cuido a
+                                ti."</p>
+                        </div>
+                    </div>
+
+                    <!-- Carta Charizard -->
+                    <div class="tcg-card charizard-card">
+                        <div class="tcg-holo"></div>
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
+                            alt="Charizard" class="poke-art">
+                        <div class="tcg-info">
+                            <h4 class="poke-name">Charizard</h4>
+                            <span class="poke-type fire"><i class="fas fa-fire"></i> Fuego / Volador</span>
+                            <p class="poke-quote">"El clásico invencible. Un fuego que nunca se apaga."</p>
+                        </div>
+                    </div>
+
+                    <!-- Carta Pikachu -->
+                    <div class="tcg-card pikachu-card">
+                        <div class="tcg-holo"></div>
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+                            alt="Pikachu" class="poke-art">
+                        <div class="tcg-info">
+                            <h4 class="poke-name">Pikachu</h4>
+                            <span class="poke-type electric" style="background: #f8d030; color: #212121;"><i
+                                    class="fas fa-bolt"></i> Eléctrico</span>
+                            <p class="poke-quote">"Nuestra chispa inicial. El compañero que siempre estará ahí."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- SECCIÓN 2: TCG HITS / PULLS DESTACADOS -->
+            <section class="poke-section" style="margin-top: 6rem;">
+                <div class="poke-section-header">
+                    <h2><i class="fas fa-gem" style="color: #63d6f1;"></i> Nuestros Mejores Hits de Cartas <i
+                            class="fas fa-gem" style="color: #63d6f1;"></i></h2>
+                    <p
+                        style="color: rgba(255,255,255,0.7); font-family: 'Outfit', sans-serif; text-align: center; margin-top: 1rem;">
+                        La suerte siempre está de nuestro lado cuando abrimos sobres juntos.</p>
+                </div>
+
+                <!-- Galería de Hits Brillantes -->
+                <div class="hits-gallery">
+                    <div class="hit-item alt-art">
+                        <div class="hit-shine"></div>
+                        <img src="images/us.jpg" alt="Hit Placeholder 1">
+                        <div class="hit-caption">
+                            <strong>Us SAR</strong>
+                            <span>"La mejor carta de la coleccion."</span>
+                        </div>
+                    </div>
+
+                    <div class="hit-item full-art">
+                        <div class="hit-shine"></div>
+                        <img src="images/reshiram.jpg" alt="Hit Placeholder 2">
+                        <div class="hit-caption">
+                            <strong>Reshiram Monocromatico</strong>
+                            <span>"White Flares (No nos lo creiamos)."</span>
+                        </div>
+                    </div>
+
+                    <div class="hit-item gold-card">
+                        <div class="hit-shine"></div>
+                        <img src="images/charizard.jpg" alt="Hit Placeholder 3">
+                        <div class="hit-caption">
+                            <strong>Charizard SR</strong>
+                            <span>"Phantasma Flames."</span>
+                        </div>
+                    </div>
+
+                    <div class="hit-item vintage">
+                        <div class="hit-shine"></div>
+                        <img src="images/flareon.jpg" alt="Hit Placeholder 4">
+                        <div class="hit-caption">
+                            <strong>Flareon SAR</strong>
+                            <span>"Prismatic Evolutions."</span>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

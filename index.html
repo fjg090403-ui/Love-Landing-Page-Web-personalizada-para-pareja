@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Marina ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuentes estilo oriental y elegante -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Serif+JP:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- PANTALLA DE BLOQUEO (CONTRASEÑA) -->
+    <div id="password-gate" class="password-gate">
+        <div class="gate-content">
+            <i class="fas fa-lock gate-icon"></i>
+            <h2 class="gate-title">Un pequeño paso antes de entrar...</h2>
+
+            <div class="password-input-group">
+                <input type="password" id="gate-password" placeholder="Ej: XXXXXXXX" maxlength="8">
+                <button id="gate-btn" class="gate-btn"><i class="fas fa-key"></i> Abrir</button>
+            </div>
+
+            <p id="gate-error" class="gate-error" style="display: none;">Pista: El comienzo de lo eterno... (DDMMAAAA)
+            </p>
+        </div>
+    </div>
+
+    <!-- MENÚ LATERAL -->
+    <nav id="mySidebar" class="sidebar">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <ul class="sidebar-links">
+            <li><a href="#inicio" onclick="closeNav()"><i class="fas fa-home"></i> Inicio</a></li>
+            <li><a href="valorant.html"><i class="fas fa-gamepad"></i> Nuestro Dúo</a></li>
+            <li><a href="pokemon.html"><i class="fas fa-bolt" style="color: #ffcb05;"></i> Pokémon</a></li>
+            <li><a href="juegos.html"><i class="fas fa-gamepad"></i> Minijuegos</a></li>
+            <li><a href="galeria.html"><i class="fas fa-image"></i> Recuerdos</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div id="main-content">
+        <!-- Botón para abrir el menú -->
+        <button class="openbtn" onclick="openNav()">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Elementos decorativos de fondo PRO -->
+        <div class="moon"></div>
+        <div class="stars"></div>
+        <main>
+            <!-- SECCIÓN: Hero & Árbol Oriental -->
+            <section id="inicio" class="hero-section">
+                <!-- Árbol central -->
+                <div class="text-content">
+                    <h1 class="title">Para Marina</h1>
+                    <p class="subtitle">Mi persona favorita en el mundo</p>
+                </div>
+
+                <div class="tree-container">
+                    <canvas id="sakuraTree"></canvas>
+                </div>
+
+                <!-- SECCIÓN: Contador -->
+                <div class="counter-container">
+                    <h2>Nuestro Viaje</h2>
+                    <div class="counter-box">
+                        <div class="time-item">
+                            <span id="years" class="number">0</span>
+                            <span class="label">Años</span>
+                        </div>
+                        <div class="time-item">
+                            <span id="months" class="number">0</span>
+                            <span class="label">Meses</span>
+                        </div>
+                        <div class="time-item">
+                            <span id="days" class="number">0</span>
+                            <span class="label">Días</span>
+                        </div>
+                        <div class="time-item">
+                            <span id="hours" class="number">00</span>
+                            <span class="label">Horas</span>
+                        </div>
+                        <div class="time-item">
+                            <span id="minutes" class="number">00</span>
+                            <span class="label">Minutos</span>
+                        </div>
+                        <div class="time-item">
+                            <span id="seconds" class="number">00</span>
+                            <span class="label">Segundos</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN: Nuestra Historia (Placeholder) -->
+            <!-- SECCIÓN: Nuestra Historia (Timeline) -->
+            <section id="historia" class="timeline-section">
+                <div class="section-header">
+                    <h2 class="section-title">Nuestra Historia</h2>
+                    <p class="section-subtitle">Los momentos que nos trajeron hasta aquí</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Hito 1: La Primera Llamada -->
+                    <div class="timeline-item left">
+                        <div class="timeline-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>La Primera Llamada y Valorant</h3>
+                            <span class="timeline-date">El Inicio de Todo</span>
+                            <p>La primera vez que hablamos por llamada para jugar al Valorant. Fue una conexión tan
+                                genial y estuvimos tan cómodos que nos liamos jugando hasta las 6 de la mañana. Yo ahí
+                                ya sabía que ibas a ser para mí, me encantaste desde el minuto cero.</p>
+                        </div>
+                    </div>
+
+                    <!-- Hito 2: El Primer Encuentro -->
+                    <div class="timeline-item right">
+                        <div class="timeline-icon">
+                            <i class="fas fa-car-side"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>El Primer Encuentro</h3>
+                            <span class="timeline-date">Jaén ➔ Granada</span>
+                            <p>La primera vez que nos vimos en persona dejé Jaén para ir a tu casa en Granada y quedarme
+                                el fin de semana contigo. Estábamos muy nerviosos, pero en el instante en que te vi, me
+                                pareciste la chica más guapísima del mundo.</p>
+                        </div>
+                    </div>
+
+                    <!-- Hito 3: Patinaje Navideño -->
+                    <div class="timeline-item left">
+                        <div class="timeline-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>La Magia de la Navidad</h3>
+                            <span class="timeline-date">Patinando Juntos</span>
+                            <p>Esa tarde que fuimos a patinar sobre hielo en Navidad... Fue un momento de risas, de
+                                sostenernos el uno al otro para no caer y de sentir que esa época del año era perfecta
+                                porque la pasaba a tu lado.</p>
+                        </div>
+                    </div>
+
+                    <!-- Hito 4: El Mirador y el Durum -->
+                    <div class="timeline-item right">
+                        <div class="timeline-icon">
+                            <i class="fas fa-star-and-crescent"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Coche, Mirador y un Dürüm</h3>
+                            <span class="timeline-date">Viendo las luces</span>
+                            <p>Aquella visita al mirador donde aparcamos el coche para ver esa serie que nos encanta. El
+                                simple hecho de compartir un durum y ver la ciudad iluminada a lo lejos fue mágico por
+                                la compañía.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN: Razones (Placeholder) -->
+            <section id="razones" class="reasons-section">
+                <h2 class="section-title">Razones para Amarte</h2>
+                <div class="cards-container">
+                    <div class="reason-card">
+                        <i class="fas fa-smile-beam"></i>
+                        <h3>Tu Sonrisa</h3>
+                        <p>Esa luz que ilumina hasta el día más oscuro y que me hace sonreír a mí también sin darme
+                            cuenta.</p>
+                    </div>
+                    <div class="reason-card">
+                        <i class="fas fa-hands-helping"></i>
+                        <h3>Tu Apoyo</h3>
+                        <p>Porque siempre estás ahí, escuchándome y apoyándome en cada locura o mal día.</p>
+                    </div>
+                    <div class="reason-card">
+                        <i class="fas fa-star"></i>
+                        <h3>Tu Ternura</h3>
+                        <p>La forma en la que me cuidas y me miras, haciéndome sentir la persona más afortunada del
+                            mundo.</p>
+                    </div>
+                    <div class="reason-card">
+                        <i class="fas fa-brain"></i>
+                        <h3>Tu Inteligencia</h3>
+                        <p>Me encanta cómo piensas, tu originalidad, tu creatividad y lo mucho que aprendo de ti cada
+                            día.</p>
+                    </div>
+                    <div class="reason-card">
+                        <i class="fas fa-fire-alt"></i>
+                        <h3>Tu Determinación</h3>
+                        <p>Esa fuerza que tienes para conseguir lo que te propones es algo que admiro profundamente.</p>
+                    </div>
+                    <div class="reason-card">
+                        <i class="fas fa-gamepad"></i>
+                        <h3>Mi Carry en Valorant</h3>
+                        <p>Aunque a veces digas que no, ¡me haces un carrito tremendo! Gracias por no tiltearte (mucho)
+                            cuando hablo mal jugando.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

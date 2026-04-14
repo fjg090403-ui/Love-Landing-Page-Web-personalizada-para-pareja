@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant Dúo 🔫</title>
+
+    <!-- Redirección de Seguridad -->
+    <script>
+        if (localStorage.getItem('site_unlocked') !== 'true') {
+            window.location.href = 'index.html';
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuentes para la estética de Riot / Valorant -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Noto+Serif+JP:300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="valorant-body">
+    <!-- Botón de retorno -->
+    <a href="index.html" class="back-btn val-back-btn">
+        <i class="fas fa-arrow-left"></i> Volver a Pantalla Principal
+    </a>
+
+    <!-- Decoración de fondo de Valorant -->
+    <div class="val-decor-bg"></div>
+    <div class="val-grid-overlay"></div>
+
+    <main class="valorant-page-container">
+        <!-- Logo / Titular -->
+        <div class="val-header">
+            <h1 class="val-main-heading">NUESTRO DÚO INMORTAL</h1>
+            <p class="val-subtitle">"Juntos carrileamos... o al menos perdemos el mental unidos."</p>
+        </div>
+
+        <!-- Tarjetas de Jugador Mejoradas (Efecto 3D Pop-out) -->
+        <div class="val-cards-container">
+
+            <!-- Tarjeta 1: Clove (Marina) -->
+            <div class="val-card clove-card">
+                <div class="card-bg-gradient"></div>
+
+                <div class="val-card-content"></div>
+                <!-- Personaje que "sale" de la carta flotando -->
+                <img src="https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/fullportrait.png"
+                    alt="Clove" class="val-agent-popout">
+
+                <div class="val-card-info">
+                    <div class="val-rank">
+                        <img src="https://media.valorant-api.com/competitivetiers/03621f52-342b-cf4e-4f86-9350a49c6d04/18/largeicon.png"
+                            alt="Diamante 1" width="60">
+                    </div>
+
+                    <div class="val-text-bottom">
+                        <h3 class="val-riot-id">IIkristy<span class="val-tag">#2005</span></h3>
+                        <p class="val-main-title">SUPPORT LETAL (CLOVE)</p>
+
+                        <div class="val-stats">
+                            <div class="val-stat-item">
+                                <span class="stat-value">Peak</span>
+                                <span class="stat-label">Diamante 1</span>
+                            </div>
+                            <div class="val-stat-item">
+                                <span class="stat-value">99%</span>
+                                <span class="stat-label">Paciencia</span>
+                            </div>
+                            <div class="val-stat-item">
+                                <span class="stat-value">Mvp</span>
+                                <span class="stat-label">De mi cora</span>
+                            </div>
+                        </div>
+                        <div class="val-joke">"No vuelvo a jugar nunca más."</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2: Jett (Erfran) -->
+            <div class="val-card jett-card">
+                <div class="card-bg-gradient"></div>
+
+                <div class="val-card-content"></div>
+
+                <img src="https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/fullportrait.png"
+                    alt="Jett" class="val-agent-popout">
+
+                <div class="val-card-info">
+                    <div class="val-rank">
+                        <img src="https://media.valorant-api.com/competitivetiers/03621f52-342b-cf4e-4f86-9350a49c6d04/19/largeicon.png"
+                            alt="Diamante 2" width="60">
+                    </div>
+
+                    <div class="val-text-bottom">
+                        <h3 class="val-riot-id">Erfran<span class="val-tag">#TMLZZ</span></h3>
+                        <p class="val-main-title">INSTALOCK DASH (JETT)</p>
+
+                        <div class="val-stats">
+                            <div class="val-stat-item">
+                                <span class="stat-value">Peak</span>
+                                <span class="stat-label">Diamante 2</span>
+                            </div>
+                            <div class="val-stat-item">
+                                <span class="stat-value">0%</span>
+                                <span class="stat-label">Mental</span>
+                            </div>
+                            <div class="val-stat-item">
+                                <span class="stat-value">100%</span>
+                                <span class="stat-label">Dash ciego</span>
+                            </div>
+                        </div>
+                        <div class="val-joke">"Otra vez un equipo de monos."</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Winrate -->
+        <div class="val-duo-stat" style="margin-top: 6rem;">
+            <div class="duo-heart"><i class="fas fa-heart"></i></div>
+            <p><strong>Winrate Juntos:</strong> Probablemente negativo, pero nos lo pasamos genial (hasta que nos entra
+                el tilt).</p>
+        </div>
+
+        <!-- Historial de Partidas Simulado (NUEVO) -->
+        <div class="val-match-history">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 2rem;">
+                <h2 class="val-section-title">ÚLTIMAS PARTIDAS (CARRYS Y TILTEOS)</h2>
+                <div class="v-points"><img
+                        src="https://media.valorant-api.com/currencies/85ad13f7-3d1b-5128-9eb2-7cd8ee0b5741/displayicon.png"
+                        width="20" alt="VP"> 9,999 (Mental restante)</div>
+            </div>
+
+            <div class="val-match defeat">
+                <div class="match-accent-bar"></div>
+                <div class="match-info">
+                    <div class="match-result">DERROTA</div>
+                    <div class="match-score">11 - 13</div>
+                </div>
+                <div class="match-map">ABYSS</div>
+                <div class="match-duo-stats">
+                    <div class="match-comment"><img
+                            src="https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/displayicon.png"
+                            width="30"> Erfran: Asesinato doble y luego me caigo del mapa.</div>
+                    <div class="match-comment"><img
+                            src="https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/displayicon.png"
+                            width="30"> IIkristy: "Ya ni me revivan, estoy harta."</div>
+                </div>
+            </div>
+
+            <div class="val-match victory">
+                <div class="match-accent-bar"></div>
+                <div class="match-info">
+                    <div class="match-result">VICTORIA</div>
+                    <div class="match-score">13 - 4</div>
+                </div>
+                <div class="match-map">BIND</div>
+                <div class="match-duo-stats">
+                    <div class="match-comment"><img
+                            src="https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/displayicon.png"
+                            width="30"> Erfran: "Mírame amor, soy el mejor Jett de EUW con 120 de ping."</div>
+                    <div class="match-comment"><img
+                            src="https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/displayicon.png"
+                            width="30"> IIkristy: "Yo carrileando con Clove, como siempre."</div>
+                </div>
+            </div>
+
+            <div class="val-match defeat hard">
+                <div class="match-accent-bar"></div>
+                <div class="match-info">
+                    <div class="match-result">DERROTA</div>
+                    <div class="match-score">2 - 13</div>
+                </div>
+                <div class="match-map">HAVEN</div>
+                <div class="match-duo-stats">
+                    <div class="match-comment" style="color: #ff4655; font-style: italic;">"Surrender al 5 en la ronda
+                        de pistolas. Mental completamente destruido."</div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+</body>
+
+</html>

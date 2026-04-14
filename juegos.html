@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Redirección de Seguridad -->
+    <script>
+        if (localStorage.getItem('site_unlocked') !== 'true') {
+            window.location.href = 'index.html';
+        }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona de Juegos 🎮</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Serif+JP:wght@300;400;700&family=Outfit:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="juegos-body">
+    <!-- Botón de retorno -->
+    <a href="index.html" class="back-btn-juegos"><i class="fas fa-arrow-left"></i> Volver</a>
+
+    <div class="juegos-container">
+        <header class="juegos-header">
+            <h1 class="juegos-title">Zona de Juegos</h1>
+            <p class="juegos-subtitle">Un poco de diversión juntos ✨</p>
+        </header>
+
+        <div class="juegos-grid">
+            <!-- Juego 1: Tic-Tac-Toe -->
+            <div class="game-card" id="game-ttt">
+                <div class="game-icon"><i class="fas fa-heart"></i></div>
+                <h3>Tres en Raya</h3>
+                <p>¿Quién ganará esta vez?</p>
+                <button class="play-btn" onclick="showGame('ttt')">Jugar</button>
+            </div>
+
+            <!-- Juego 2: Memory -->
+            <div class="game-card" id="game-memory">
+                <div class="game-icon"><i class="fas fa-th-large"></i></div>
+                <h3>Memoria</h3>
+                <p>Encuentra las parejas.</p>
+                <button class="play-btn" onclick="showGame('memory')">Jugar</button>
+            </div>
+
+            <!-- Juego 3: Catching Hearts -->
+            <div class="game-card" id="game-catch">
+                <div class="game-icon"><i class="fas fa-cloud-showers-heavy"></i></div>
+                <h3>Lluvia de Amor</h3>
+                <p>Atrapa tantos como puedas.</p>
+                <button class="play-btn" onclick="showGame('catch')">Jugar</button>
+            </div>
+
+            <!-- Juego 4: Pokemon Guess -->
+            <div class="game-card" id="game-poke">
+                <div class="game-icon"><i class="fas fa-question"></i></div>
+                <h3>Adivina el Pokémon</h3>
+                <p>¿Quién es ese Pokémon?</p>
+                <button class="play-btn" onclick="showGame('poke')">Jugar</button>
+            </div>
+
+            <!-- Juego 5: Simon Says -->
+            <div class="game-card" id="game-simon">
+                <div class="game-icon"><i class="fas fa-magic"></i></div>
+                <h3>Simon Dice</h3>
+                <p>Sigue el patrón de luces.</p>
+                <button class="play-btn" onclick="showGame('simon')">Jugar</button>
+            </div>
+
+            <!-- Juego 6: Ahorcado -->
+            <div class="game-card" id="game-hangman">
+                <div class="game-icon"><i class="fas fa-font"></i></div>
+                <h3>Ahorcado de Amor</h3>
+                <p>Adivina la frase secreta.</p>
+                <button class="play-btn" onclick="showGame('hangman')">Jugar</button>
+            </div>
+
+            <!-- Juego 7: Star Hunter -->
+            <div class="game-card" id="game-stars">
+                <div class="game-icon"><i class="fas fa-star"></i></div>
+                <h3>Cazador de Estrellas</h3>
+                <p>¡Haz click rápido!</p>
+                <button class="play-btn" onclick="showGame('stars')">Jugar</button>
+            </div>
+
+            <!-- Juego 8: Flappy Heart -->
+            <div class="game-card" id="game-flappy">
+                <div class="game-icon"><i class="fas fa-dove"></i></div>
+                <h3>Flappy Heart</h3>
+                <p>Vuela entre obstáculos.</p>
+                <button class="play-btn" onclick="showGame('flappy')">Jugar</button>
+            </div>
+
+
+
+            <!-- Juego 9: Love Quiz -->
+            <div class="game-card" id="game-quiz">
+                <div class="game-icon"><i class="fas fa-heartbeat"></i></div>
+                <h3>Love Quiz</h3>
+                <p>¿Cuánto nos conocemos?</p>
+                <button class="play-btn" onclick="showGame('quiz')">Jugar</button>
+            </div>
+        </div>
+
+        <!-- Overlays para los juegos -->
+        <div id="game-overlay" class="game-overlay">
+            <div class="overlay-content">
+                <button class="close-overlay" onclick="closeGame()">&times;</button>
+                <div id="game-stage"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="juegos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
